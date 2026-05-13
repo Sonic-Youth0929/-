@@ -1,0 +1,4 @@
+interface:
+  display_name: "时也运也"
+  short_description: "Fully audit, ingest, chunk, annotate, and validate books into retrieval-ready knowledge systems."
+  default_prompt: "Use $shi-ye-yun-ye to fully ingest this book into an auditable Markdown knowledge system with coverage and semantic validation reports."
