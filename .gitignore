@@ -1,0 +1,30 @@
+# Generated book outputs
+book_ingestion/
+raw_chapters/
+chunks/
+chunk_summaries/
+chunk_terms/
+semantic_annotations/
+manifests/
+reports/
+knowledge_bases/
+
+# Local source materials
+*.pdf
+*.epub
+*.mobi
+*.azw3
+*.djvu
+
+# Archives and temp files
+*.zip
+*.7z
+*.rar
+*.tmp
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
